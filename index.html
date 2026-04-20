@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>לכל עניין יהודי | שירותי קודש</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@200;400;600;800&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-surface": "#1c1c18",
+          "on-primary-fixed": "#101b30",
+          "error-container": "#ffdad6",
+          "on-error-container": "#93000a",
+          "primary-fixed-dim": "#bbc6e2",
+          "primary": "#1e3a8a",
+          "on-error": "#ffffff",
+          "surface-dim": "#dcdad3",
+          "on-surface-variant": "#45474d",
+          "on-secondary-fixed": "#001d36",
+          "on-tertiary-fixed-variant": "#5d4201",
+          "on-secondary-fixed-variant": "#2f4865",
+          "inverse-primary": "#bbc6e2",
+          "on-primary-container": "#e0f2fe",
+          "outline-variant": "#c5c6cd",
+          "tertiary-fixed-dim": "#f59e0b",
+          "primary-container": "#eff6ff",
+          "secondary-fixed-dim": "#afc9ea",
+          "tertiary-container": "#fffbeb",
+          "surface-bright": "#ffffff",
+          "surface": "#f8fafc",
+          "on-tertiary": "#ffffff",
+          "secondary-fixed": "#d1e4ff",
+          "on-secondary": "#ffffff",
+          "on-primary-fixed-variant": "#3c475d",
+          "on-tertiary-container": "#92400e",
+          "inverse-on-surface": "#f3f0ea",
+          "error": "#ba1a1a",
+          "on-tertiary-fixed": "#261900",
+          "on-primary": "#ffffff",
+          "inverse-surface": "#1e293b",
+          "tertiary": "#b45309",
+          "surface-tint": "#3b82f6",
+          "surface-container-high": "#f1f5f9",
+          "surface-variant": "#f1f5f9",
+          "surface-container-lowest": "#ffffff",
+          "on-secondary-container": "#1e40af",
+          "outline": "#94a3b8",
+          "surface-container-highest": "#e2e8f0",
+          "surface-container": "#f8fafc",
+          "secondary-container": "#dbeafe",
+          "background": "#f8fafc",
+          "on-background": "#0f172a",
+          "tertiary-fixed": "#fef3c7",
+          "surface-container-low": "#ffffff",
+          "secondary": "#3b82f6",
+          "primary-fixed": "#dbeafe"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.5rem",
+          "lg": "1rem",
+          "xl": "1.5rem",
+          "2xl": "2rem",
+          "full": "9999px"
+        },
+        "fontFamily": {
+          "headline": ["Assistant", "sans-serif"],
+          "body": ["Heebo", "sans-serif"],
+          "label": ["Heebo", "sans-serif"]
+        }
+      }
+    }
+  }
+</script>
+<style>
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    vertical-align: middle;
+  }
+  body {
+    font-family: 'Heebo', sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, .brand-font {
+    font-family: 'Assistant', sans-serif;
+  }
+  .blob {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(59,130,246,0.1) 0%, rgba(255,255,255,0) 70%);
+    border-radius: 50%;
+    z-index: -1;
+  }
+</style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-fixed selection:text-primary">
+
+<!-- TopAppBar -->
+<header class="bg-white/80 backdrop-blur-xl border-b border-slate-100 text-primary docked full-width top-0 sticky z-50 transition-all duration-300">
+  <div class="flex justify-between items-center px-6 md:px-12 py-4 w-full max-w-screen-2xl mx-auto">
+    <div class="flex items-center gap-2">
+      <div class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center shadow-lg shadow-primary/20">
+        <span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">temple_hindu</span>
+      </div>
+      <div class="font-['Assistant'] text-xl md:text-2xl font-extrabold tracking-tight text-primary">לכל עניין יהודי</div>
+    </div>
+    <nav class="hidden lg:flex items-center space-x-reverse space-x-8">
+      <a class="text-slate-600 hover:text-primary font-medium transition-colors" href="#mezuzot">בדיקת מזוזות</a>
+      <a class="text-slate-600 hover:text-primary font-medium transition-colors" href="#kashrut">כשרות המטבח</a>
+      <a class="text-slate-600 hover:text-primary font-medium transition-colors" href="#barmitzva">הכנה לבר מצווה</a>
+      <a class="text-slate-600 hover:text-primary font-medium transition-colors" href="#contact">צור קשר</a>
+    </nav>
+    <div class="flex items-center space-x-reverse space-x-4">
+      <a href="#contact" class="hidden sm:flex bg-primary text-white px-6 py-2.5 rounded-full text-sm font-bold shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all">יצירת קשר</a>
+      <span class="material-symbols-outlined cursor-pointer text-slate-500 hover:text-primary lg:hidden">menu</span>
+    </div>
+  </div>
+</header>
+
+<main class="w-full relative overflow-hidden">
+  <div class="blob -top-24 -right-24"></div>
+  <div class="blob top-1/2 -left-48"></div>
+
+  <!-- Hero Section -->
+  <section class="px-6 md:px-12 py-16 md:py-32">
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+      <div class="flex-1 text-center lg:text-right">
+        <span class="inline-block px-4 py-1.5 bg-primary/10 text-primary text-xs font-bold rounded-full mb-6 uppercase tracking-wider">לכל עניין יהודי</span>
+        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight leading-[1.1] mb-8 text-slate-900">
+          שומרים על המסורת,<br/><span class="text-primary">מתוך אמונה ודיוק.</span>
+        </h1>
+        <p class="text-lg md:text-xl text-slate-600 font-normal max-w-2xl mx-auto lg:mx-0 mb-10 leading-relaxed">
+          מרכז מומחה לבדיקת מזוזות ותפילין, הכשרת מטבחים וחינוך קהילתי. מקצועיות הלכתית בסטנדרטים הגבוהים ביותר.
+        </p>
+        <div class="flex flex-wrap justify-center lg:justify-start gap-4">
+          <a href="#contact" class="bg-primary text-white px-10 py-4 rounded-2xl text-base font-bold shadow-xl shadow-primary/30 hover:translate-y-[-2px] transition-all">הזמנת שירות עכשיו</a>
+          <a href="#services" class="bg-white text-slate-700 border border-slate-200 px-10 py-4 rounded-2xl text-base font-bold hover:bg-slate-50 transition-all">גלה את השירותים</a>
+        </div>
+      </div>
+      <div class="flex-1 relative">
+        <div class="relative z-10 p-4 bg-white rounded-[2.5rem] shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500">
+          <div class="aspect-[4/5] w-full rounded-[2rem] overflow-hidden">
+            <img alt="מזוזה" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCuKd1LeGZTDyf2LNBvA5pr3BejwTHrT6ZMejqRbiEqdagrZ-6qvK5ttQpdyBwQbe-FYZUVaaHQKdxOyv3OiAx2yB6IobrAONw9iF9H3qtzGohc3tp87bN_UlIDysauLI7uYtqRl4-wb7lLohQPeYk-LM9eNOMOrZ20XQ8zvUkrsP8KYzsYIbCfc_DVPmfncpz9uIcvXB2T7TRR67OQyDaQMXdUAMj7h5Lsk0JR2xPuP7GrhnVvcMWMhAKLhi7HdZr0Xn6GBloahE"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="bg-primary-container/30 px-6 md:px-12 py-24 rounded-t-[3rem] md:rounded-t-[5rem]">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-5xl font-bold tracking-tight text-slate-900 mb-4">השירותים שלנו</h2>
+        <p class="text-slate-600 text-lg max-w-2xl mx-auto">מענה מקצועי לכל שלב במסע הרוחני והדתי של המשפחה שלכם.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Service 1 -->
+        <div id="mezuzot" class="bg-white p-10 rounded-[2rem] shadow-xl shadow-slate-200/50 group hover:bg-primary transition-all duration-500 hover:-translate-y-2">
+          <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-blue-400/20 transition-colors">
+            <span class="material-symbols-outlined text-4xl text-primary group-hover:text-white" style="font-variation-settings: 'FILL' 1;">verified</span>
+          </div>
+          <h3 class="text-2xl font-bold mb-4 text-slate-900 group-hover:text-white">בדיקת מזוזות ותפילין</h3>
+          <p class="text-slate-600 group-hover:text-blue-100 leading-relaxed mb-8">בדיקה קפדנית על ידי סופרי סת"ם מוסמכים כדי להבטיח את כשרות ושלמות התשמישים שלכם.</p>
+          <a class="inline-flex items-center gap-2 text-primary font-bold group-hover:text-white transition-all" href="#contact">
+            <span>לפרטים נוספים</span>
+            <span class="material-symbols-outlined text-sm">arrow_back</span>
+          </a>
+        </div>
+
+        <!-- Service 2 -->
+        <div id="kashrut" class="bg-white p-10 rounded-[2rem] shadow-xl shadow-slate-200/50 group hover:bg-primary transition-all duration-500 hover:-translate-y-2">
+          <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-blue-400/20 transition-colors">
+            <span class="material-symbols-outlined text-4xl text-primary group-hover:text-white" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+          </div>
+          <h3 class="text-2xl font-bold mb-4 text-slate-900 group-hover:text-white">הכשרת מטבח</h3>
+          <p class="text-slate-600 group-hover:text-blue-100 leading-relaxed mb-8">ייעוץ והכשרה מעשית לשמירה על מטבח כשר בבית, החל מהכשרה ראשונית ועד ליווי שוטף.</p>
+          <a class="inline-flex items-center gap-2 text-primary font-bold group-hover:text-white transition-all" href="#contact">
+            <span>לפרטים נוספים</span>
+            <span class="material-symbols-outlined text-sm">arrow_back</span>
+          </a>
+        </div>
+
+        <!-- Service 3 -->
+        <div id="barmitzva" class="bg-white p-10 rounded-[2rem] shadow-xl shadow-slate-200/50 group hover:bg-primary transition-all duration-500 hover:-translate-y-2">
+          <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-blue-400/20 transition-colors">
+            <span class="material-symbols-outlined text-4xl text-primary group-hover:text-white" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+          </div>
+          <h3 class="text-2xl font-bold mb-4 text-slate-900 group-hover:text-white">הכנה לבר מצווה</h3>
+          <p class="text-slate-600 group-hover:text-blue-100 leading-relaxed mb-8">הכנה מלאה ומרגשת לנער לקראת המעבר לבגרות, תוך התמקדות במשמעות, היסטוריה וחוויה.</p>
+          <a class="inline-flex items-center gap-2 text-primary font-bold group-hover:text-white transition-all" href="#contact">
+            <span>לפרטים נוספים</span>
+            <span class="material-symbols-outlined text-sm">arrow_back</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Contact Section -->
+  <section class="py-24 px-6 md:px-12">
+    <div class="max-w-5xl mx-auto bg-slate-900 rounded-[3rem] p-10 md:p-16 relative overflow-hidden shadow-2xl">
+      <div class="absolute top-0 right-0 w-64 h-64 bg-primary/20 blur-[100px] rounded-full"></div>
+      <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-12">
+        <div class="text-center md:text-right">
+          <h2 class="text-3xl md:text-5xl font-bold text-white mb-4">זקוקים לסיוע מיידי?</h2>
+          <p class="text-slate-400 text-lg">אנחנו כאן לכל שאלה, ייעוץ או הכוונה דחופה.</p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-4 w-full md:w-auto">
+          <a href="#contact" class="flex items-center justify-center gap-3 bg-white text-slate-900 px-8 py-5 font-bold rounded-2xl hover:scale-105 transition-all shadow-lg shadow-white/5">
+            <span class="material-symbols-outlined">mail</span>
+            <span>שלחו הודעה</span>
+          </a>
+          <!-- HIDDEN: phone button -->
+          <!-- <a class="flex items-center justify-center gap-3 bg-white text-slate-900 px-8 py-5 font-bold rounded-2xl hover:scale-105 transition-all shadow-lg" href="tel:PHONE_NUMBER">
+            <span class="material-symbols-outlined">call</span>
+            <span>חייגו אלינו</span>
+          </a> -->
+          <!-- HIDDEN: WhatsApp button -->
+          <!-- <a class="flex items-center justify-center gap-3 bg-[#25D366] text-white px-8 py-5 font-bold rounded-2xl hover:scale-105 transition-all shadow-xl" href="https://wa.me/PHONE_NUMBER">
+            <span>שלחו הודעת WhatsApp</span>
+          </a> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form (FAQ hidden) -->
+  <section id="contact" class="py-24 px-6 md:px-12 bg-white">
+    <div class="max-w-7xl mx-auto">
+
+      <!-- FAQ HIDDEN - uncomment to restore
+      <div class="lg:col-span-5">
+        <h2 class="text-4xl font-bold mb-10 text-slate-900">שאלות נפוצות</h2>
+        <div class="space-y-10">
+          <div class="group">
+            <h4 class="text-xl font-bold mb-3 text-slate-800 group-hover:text-primary transition-colors">כמה זמן לוקחת בדיקת מזוזה?</h4>
+            <p class="text-slate-600 leading-relaxed">בדרך כלל 2-3 ימי עסקים. אנו מציעים שירות אקספרס למקרים דחופים כמו מעבר דירה.</p>
+          </div>
+          <div class="group">
+            <h4 class="text-xl font-bold mb-3 text-slate-800 group-hover:text-primary transition-colors">האם אתם מגיעים לביקורי בית?</h4>
+            <p class="text-slate-600 leading-relaxed">בוודאי. אנו משרתים את כל האזור.</p>
+          </div>
+        </div>
+      </div>
+      -->
+
+      <div class="max-w-3xl mx-auto">
+        <div class="bg-slate-50 p-10 md:p-14 rounded-[3rem] border border-slate-100 shadow-sm">
+          <h3 class="text-3xl font-bold mb-2 text-slate-900">בקשת ייעוץ</h3>
+          <p class="text-slate-500 mb-8">מלאו את הטופס ונחזור אליכם בהקדם.</p>
+
+          <!-- Formspree form — replace FORM_ID with your ID from formspree.io -->
+          <form action="https://formspree.io/f/mgorzdlv" method="POST" class="space-y-6">
+            <input type="hidden" name="_replyto" value="ygli770@gmail.com"/>
+            <input type="hidden" name="_subject" value="פנייה חדשה מהאתר"/>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="flex flex-col gap-2">
+                <label class="text-sm font-bold text-slate-700">שם מלא</label>
+                <input name="name" required class="bg-white border border-slate-200 rounded-xl focus:border-primary focus:ring-4 focus:ring-primary/10 px-5 py-4 transition-all outline-none" placeholder="ישראל ישראלי" type="text"/>
+              </div>
+              <div class="flex flex-col gap-2">
+                <label class="text-sm font-bold text-slate-700">דואר אלקטרוני</label>
+                <input name="email" required class="bg-white border border-slate-200 rounded-xl focus:border-primary focus:ring-4 focus:ring-primary/10 px-5 py-4 transition-all outline-none" placeholder="name@example.com" type="email"/>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <label class="text-sm font-bold text-slate-700">מספר טלפון (אופציונלי)</label>
+              <input name="phone" class="bg-white border border-slate-200 rounded-xl focus:border-primary focus:ring-4 focus:ring-primary/10 px-5 py-4 transition-all outline-none" placeholder="050-0000000" type="tel"/>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <label class="text-sm font-bold text-slate-700">סוג השירות המבוקש</label>
+              <select name="service" class="bg-white border border-slate-200 rounded-xl focus:border-primary focus:ring-4 focus:ring-primary/10 px-5 py-4 transition-all outline-none">
+                <option>בדיקת מזוזות ותפילין</option>
+                <option>הכשרת מטבח ביתי</option>
+                <option>לימוד לבר מצווה</option>
+                <option>אחר</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <label class="text-sm font-bold text-slate-700">הודעה</label>
+              <textarea name="message" required class="bg-white border border-slate-200 rounded-xl focus:border-primary focus:ring-4 focus:ring-primary/10 px-5 py-4 transition-all outline-none" placeholder="איך נוכל לעזור לכם?" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-primary text-white py-5 rounded-2xl font-bold text-lg shadow-xl shadow-primary/20 hover:bg-primary/90 transition-all">שלח פנייה</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200 py-16 px-6 md:px-12">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+    <div class="space-y-4 max-w-sm">
+      <div class="font-['Assistant'] text-2xl font-extrabold text-primary">לכל עניין יהודי</div>
+      <p class="text-slate-500 text-sm leading-relaxed">© 2025 לכל עניין יהודי. מפיצים אור ומסורת. כל הזכויות שמורות.</p>
+    </div>
+    <div class="grid grid-cols-2 gap-16">
+      <div class="flex flex-col space-y-3">
+        <h5 class="font-bold text-slate-900 mb-2">שירותים</h5>
+        <a class="text-slate-500 hover:text-primary transition-colors text-sm" href="#mezuzot">בדיקת מזוזות</a>
+        <a class="text-slate-500 hover:text-primary transition-colors text-sm" href="#kashrut">כשרות המטבח</a>
+        <a class="text-slate-500 hover:text-primary transition-colors text-sm" href="#barmitzva">בר מצווה</a>
+      </div>
+      <div class="flex flex-col space-y-3">
+        <h5 class="font-bold text-slate-900 mb-2">יצירת קשר</h5>
+        <a class="text-slate-500 hover:text-primary transition-colors text-sm" href="#contact">צור קשר</a>
+        <a class="text-slate-500 hover:text-primary transition-colors text-sm" href="mailto:ygli770@gmail.com">ygli770@gmail.com</a>
+      </div>
+    </div>
+    <div class="flex flex-col items-end gap-4">
+      <div class="flex space-x-reverse space-x-4">
+        <a href="mailto:ygli770@gmail.com" class="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-slate-400 hover:text-primary transition-all">
+          <span class="material-symbols-outlined">mail</span>
+        </a>
+      </div>
+      <div class="text-xs font-bold tracking-widest text-slate-400 uppercase">ישראל</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
